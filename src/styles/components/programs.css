@@ -322,15 +322,15 @@
 
 @media (max-width: 860px) {
   .programs-section {
-    padding: 24px 0 32px;
+    padding: 44px 0 36px;
   }
 
   .programs-header {
     flex-direction: column;
     align-items: flex-start;
-    gap: 14px;
-    padding: 0 20px;
-    margin-bottom: 18px;
+    gap: 16px;
+    padding: 0 24px;
+    margin-bottom: 24px;
   }
 
   .programs-header-actions {
@@ -339,23 +339,23 @@
   }
 
   .programs-track-wrap {
-    padding: 4px 20px 16px;
+    padding: 8px 24px 20px;
   }
 
   .programs-track {
-    gap: 14px;
+    gap: 18px;
   }
 
   .program-card {
-    width: 300px;
-    min-height: 370px;
+    width: 310px;
+    min-height: 360px;
   }
 
   .program-card__body {
-    padding: 18px 16px;
+    padding: 22px 20px;
   }
 
   .program-card__title {
-    font-size: 1.24rem;
+    font-size: 1.28rem;
   }
 }

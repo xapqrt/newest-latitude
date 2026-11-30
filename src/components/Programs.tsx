@@ -168,7 +168,6 @@ export default function Programs() {
     <section ref={sectionRef} className="programs-section" id="programs">
       <div className="programs-header">
         <div className="programs-header-left">
-          <span className="programs-label">Our Programs</span>
           <h2>{COPY.programs.heading}</h2>
           <p>{COPY.programs.sub}</p>
         </div>
@@ -243,14 +242,14 @@ export default function Programs() {
                 <div className="program-card__body">
                   <div className="program-card__title">{p.title}</div>
                   <div className="program-card__meta">
-                    <span>⏱ {p.duration}</span>
-                    <span>📍 {p.location}</span>
+                    <span>{p.duration}</span>
+                    <span>·</span>
+                    <span>{p.location}</span>
                   </div>
-                  <p className="program-card__desc">{p.desc}</p>
                   <div className="program-card__footer">
                     <span className="program-card__price">{p.price ?? 'Custom pricing'}</span>
                     <span className="program-card__cta">
-                      Discover
+                      Explore
                       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                         <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z" />
                       </svg>
