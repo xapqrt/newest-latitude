@@ -1,4 +1,3 @@
-
 import { COPY } from '../data/copy'
 
 const FEATURES = [
@@ -10,14 +9,17 @@ const FEATURES = [
 
 export default function WhyUs() {
   return (
-    <section className="band band--why">
+    <section className="band band--why band--cream">
       <div className="band__inner">
+        <span className="why__eyebrow" data-reveal>Why Lookfar Outdoors</span>
         <h2 className="band__title" data-reveal>{COPY.why.heading[0]} <span>{COPY.why.heading[1]}</span></h2>
-        <p className="why__aside" data-reveal>{COPY.why.aside}</p>
+        <p className="why__aside" data-reveal>Built for parents who want real outdoor growth without worrying about logistics.</p>
         <div className="why__grid">
           {FEATURES.map((f) => (
             <article key={f.title} className="why__card" data-reveal>
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d={f.icon} /></svg>
+              <div className="why__icon-wrap">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d={f.icon} /></svg>
+              </div>
               <h3>{f.title}</h3>
               <p>{f.desc}</p>
             </article>

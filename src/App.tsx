@@ -137,11 +137,11 @@ function HomePage() {
       <Scene images={[hills, trail]} tone="pine">
         <Programs />
       </Scene>
-      <Scene images={[boulders, night]} tone="night">
+      <Scene images={[boulders]} tone="night">
         <DayAtCamp />
-        <WhyUs />
       </Scene>
-      <Scene images={[lake]} tone="dusk">
+      <WhyUs />
+      <Scene images={[night, lake]} tone="dusk">
         <Reviews />
         <CTA />
       </Scene>
