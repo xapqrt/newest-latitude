@@ -332,3 +332,32 @@ main .fp-title, main .fp-hero__title { color: var(--t-head); }
 main .fp-text, main .fp-activity p, main .fp-timeline__desc { color: var(--t-soft); }
 main .fp-timeline__title, main .fp-activity h3 { color: var(--t-head); }
 main .fp-timeline__time, main .fp-fact__value { color: var(--t-amber); }
+
+/* Tactile hover micro-animations for cards & CTAs */
+.why__card,
+.review {
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, box-shadow 0.3s ease;
+}
+
+.why__card:hover,
+.review:hover {
+  transform: translateY(-6px);
+  border-color: rgba(255, 180, 84, 0.55);
+  box-shadow: 0 24px 48px -20px rgba(0, 0, 0, 0.65);
+}
+
+.why__card svg {
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.why__card:hover svg {
+  transform: scale(1.12) rotate(-4deg);
+}
+
+.day__tile figcaption {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.day__tile:hover figcaption {
+  transform: translateY(-4px);
+}
