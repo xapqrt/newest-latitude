@@ -6,7 +6,6 @@ import Hero from './components/Hero'
 import Programs from './components/Programs'
 import WhyUs from './components/WhyUs'
 import Scene from './components/Scene'
-import trail from './assets/bg/trail.webp'
 import hills from './assets/bg/hills.webp'
 import boulders from './assets/bg/boulders.webp'
 import night from './assets/bg/night.webp'
@@ -134,11 +133,13 @@ function HomePage() {
   return (
     <div ref={ref}>
       <Hero />
-      <Scene images={[hills, trail]} tone="pine">
+      <Scene images={[hills]} tone="pine">
         <Programs />
       </Scene>
-      <Scene images={[boulders, night]} tone="night">
+      <Scene images={[boulders]} tone="night">
         <DayAtCamp />
+      </Scene>
+      <Scene images={[night]} tone="night">
         <WhyUs />
       </Scene>
       <Scene images={[lake]} tone="dusk">

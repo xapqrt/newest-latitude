@@ -5,10 +5,10 @@
 :root { --page: var(--forest-deep); }
 .band, .programs, .day, .gallery { position: relative; }
 
-/* Scenes: photos stacked behind a run of sections. They scroll with the page and dissolve into each other. */
-.scene { position: relative; isolation: isolate; padding: 100px 0; }
-.scene + .scene { margin-top: -200px; }
-.hero-wrapper + .scene { margin-top: -180px; }
+/* Scenes: each section gets a clean photo that dissolves smoothly into --forest-deep at top & bottom */
+.scene { position: relative; isolation: isolate; padding: 72px 0; }
+.scene + .scene { margin-top: -56px; }
+.hero-wrapper + .scene { margin-top: -40px; }
 .scene__bg { position: absolute; inset: 0; z-index: -1; pointer-events: none; display: flex; flex-direction: column; }
 .scene__slice { position: relative; flex: 1 1 0; min-height: 0; overflow: hidden; margin-bottom: -120px;
   -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 160px, #000 calc(100% - 160px), transparent 100%);
@@ -122,8 +122,8 @@ body { background: var(--forest-deep); }
 
 /* More breathing room */
 .scene--pine .scene__sticky::after { background: linear-gradient(to bottom, rgba(7,16,14,0.38), rgba(7,16,14,0.22)); }
-.scene { padding: 240px 0; }
-.scene + .scene { margin-top: -240px; }
+.scene { padding: 72px 0; }
+.scene + .scene { margin-top: -56px; }
 .band { padding: 96px 32px; }
 .programs, .day { padding: 24px 32px; }
 .programs__head { margin-bottom: 64px; }
@@ -218,22 +218,22 @@ body { background: var(--forest-deep); }
 .insta__text small { font-size: 0.9rem; color: var(--accent-warm); font-weight: 700; }
 
 @media (max-width: 860px) {
-  .scene { padding: 56px 0; }
-  .scene + .scene { margin-top: -40px; }
-  .hero-wrapper + .scene { margin-top: 0; padding-top: 40px; }
-  .scene__slice { margin-bottom: -64px; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 96px, #000 calc(100% - 96px), transparent 100%); mask-image: linear-gradient(to bottom, transparent 0, #000 96px, #000 calc(100% - 96px), transparent 100%); }
-  .band { padding: 56px 24px; }
-  .band--cta { padding: 72px 24px 52px; }
-  .programs, .day { padding: 20px 24px; }
-  .day .programs__head { margin-bottom: 28px; }
-  .day__grid { gap: 14px; }
-  .day__tile { aspect-ratio: 4 / 5; border-radius: 20px; }
-  .day__more { margin-top: 32px; }
-  .why__grid { gap: 14px; margin-top: 28px; }
-  .why__card { padding: 24px 18px; border-radius: 20px; }
-  .reviews__grid { gap: 18px; margin-top: 28px; }
-  .review { padding: 28px 22px; border-radius: 22px; gap: 20px; }
-  .insta { width: 60px; height: 60px; }
+  .scene { padding: 28px 0; }
+  .scene + .scene { margin-top: -20px; }
+  .hero-wrapper + .scene { margin-top: 0; padding-top: 24px; }
+  .scene__slice { margin-bottom: 0; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 72px, #000 calc(100% - 72px), transparent 100%); mask-image: linear-gradient(to bottom, transparent 0, #000 72px, #000 calc(100% - 72px), transparent 100%); }
+  .band { padding: 36px 20px; }
+  .band--cta { padding: 52px 20px 36px; }
+  .programs, .day { padding: 14px 20px; }
+  .day .programs__head { margin-bottom: 20px; }
+  .day__grid { gap: 12px; }
+  .day__tile { aspect-ratio: 4 / 5; border-radius: 18px; }
+  .day__more { margin-top: 24px; }
+  .why__grid { gap: 12px; margin-top: 22px; }
+  .why__card { padding: 20px 16px; border-radius: 18px; }
+  .reviews__grid { gap: 14px; margin-top: 22px; }
+  .review { padding: 24px 20px; border-radius: 20px; gap: 16px; }
+  .insta { width: 58px; height: 58px; }
 }
 
 /* About + Programs pages */
@@ -281,8 +281,8 @@ body { background: var(--forest-deep); }
 .insta svg { width: 32px; height: 32px; color: #fff; }
 .insta:hover { transform: translateY(-3px) scale(1.06); }
 @media (max-width: 860px) {
-  .hero-wrapper + .scene { margin-top: 0; padding-top: 40px; }
-  .insta { width: 60px; height: 60px; }
+  .hero-wrapper + .scene { margin-top: 0; padding-top: 24px; }
+  .insta { width: 58px; height: 58px; }
 }
 
 /* Closing gap: call to action sits close to the footer button */
