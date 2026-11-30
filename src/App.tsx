@@ -55,7 +55,7 @@ const PAGE_META: Record<string, { title: string; description: string; ogImage?: 
   },
   'little-explorers': {
     title: 'Outdoor Education Camp - 3D2N — LookfarOutdoors',
-    description: 'Outdoor education camp with hands-on wilderness challenges for kids aged 7–12 in Kanakapura, guided at a 1:3 ratio.',
+    description: 'Outdoor education camp with hands-on wilderness challenges for kids aged 7–12 in Ramanagara, guided at a 1:3 ratio.',
   },
   'junior-adventurers': {
     title: 'Outdoor Education Camp - 5D4N — LookfarOutdoors',

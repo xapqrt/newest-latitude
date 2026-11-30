@@ -218,14 +218,17 @@ body { background: var(--forest-deep); }
 .insta__text small { font-size: 0.9rem; color: var(--accent-warm); font-weight: 700; }
 
 @media (max-width: 860px) {
-  .scene { padding: 70px 0; }
-  .scene + .scene { margin-top: -140px; }
-  .hero-wrapper + .scene { margin-top: -120px; }
-  .scene__slice { margin-bottom: -90px; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 110px, #000 calc(100% - 110px), transparent 100%); mask-image: linear-gradient(to bottom, transparent 0, #000 110px, #000 calc(100% - 110px), transparent 100%); }
-  .band { padding: 44px 20px; }
-  .band--cta { padding: 70px 20px 60px; }
+  .scene { padding: 28px 0; }
+  .scene + .scene { margin-top: -24px; }
+  .hero-wrapper + .scene { margin-top: 0; padding-top: 24px; }
+  .scene__slice { margin-bottom: -48px; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 72px, #000 calc(100% - 72px), transparent 100%); mask-image: linear-gradient(to bottom, transparent 0, #000 72px, #000 calc(100% - 72px), transparent 100%); }
+  .band { padding: 32px 20px; }
+  .band--cta { padding: 48px 20px 32px; }
   .programs, .day { padding: 12px 20px; }
-  .insta { width: 100%; }
+  .day .programs__head { margin-bottom: 20px; }
+  .day__tile { aspect-ratio: 1 / 1; border-radius: 16px; }
+  .day__more { margin-top: 24px; }
+  .insta { width: 56px; height: 56px; }
 }
 
 /* About + Programs pages */
@@ -273,8 +276,8 @@ body { background: var(--forest-deep); }
 .insta svg { width: 32px; height: 32px; color: #fff; }
 .insta:hover { transform: translateY(-3px) scale(1.06); }
 @media (max-width: 860px) {
-  .hero-wrapper + .scene { margin-top: -10px; padding-top: 90px; }
-  .insta { width: 60px; height: 60px; }
+  .hero-wrapper + .scene { margin-top: 0; padding-top: 24px; }
+  .insta { width: 56px; height: 56px; }
 }
 
 /* Closing gap: call to action sits close to the footer button */

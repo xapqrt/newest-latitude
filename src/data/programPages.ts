@@ -84,7 +84,7 @@ export const PROGRAM_PAGES: Record<string, ProgramPage> = {
       },
       {
         label: "Location",
-        value: "Kanakapura"
+        value: "Ramanagara"
       }
     ],
     overviewTitle: "Where Curiosity Meets Nature",
@@ -246,7 +246,7 @@ export const PROGRAM_PAGES: Record<string, ProgramPage> = {
       },
       {
         label: "Location",
-        value: "Kanakapura"
+        value: "Ramanagara"
       }
     ],
     overviewTitle: "Where Courage Meets Adventure",

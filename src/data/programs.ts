@@ -54,7 +54,7 @@ export const PROGRAMS: Program[] = [
     age: 'Ages 7–12',
     ageFilter: '7-12',
     duration: '3 Days, 2 Nights',
-    location: 'Kanakapura',
+    location: 'Ramanagara',
     group: 'Max 18 kids',
     ageColor: '#c4501a',
     img: oedCampImage,
